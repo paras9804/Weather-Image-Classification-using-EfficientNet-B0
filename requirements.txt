@@ -1,0 +1,12 @@
+tensorflow==2.15.0
+opencv-python
+pillow
+seaborn
+matplotlib
+numpy
+pandas
+scikit-learn
+kaggle
+zipfile36
+
+

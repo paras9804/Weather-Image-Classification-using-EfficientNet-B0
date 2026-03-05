@@ -1,0 +1,5 @@
+weatherenv/
+weatherenv2/
+Multi-class Weather Dataset/
+__pycache__/
+*.keras
